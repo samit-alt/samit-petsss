@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Samit Pets</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#eef2f3;
+}
+
+header{
+background:#1f2937;
+color:white;
+padding:25px;
+text-align:center;
+}
+
+nav{
+background:#374151;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.section{
+padding:40px;
+text-align:center;
+}
+
+.card{
+background:white;
+padding:20px;
+margin:20px;
+border-radius:12px;
+display:inline-block;
+width:260px;
+box-shadow:0 0 15px rgba(0,0,0,0.1);
+}
+
+.gallery img{
+width:220px;
+margin:10px;
+border-radius:10px;
+}
+
+button{
+padding:10px 20px;
+background:#111827;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+input{
+padding:10px;
+border-radius:6px;
+border:1px solid gray;
+}
+
+footer{
+background:#1f2937;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+</style>
+
+<script>
+
+function dogTip(){
+alert("Tip: Walk your dog daily and give fresh water!");
+}
+
+function findBreed(){
+
+let breed=document.getElementById("breed").value;
+
+if(breed=="labrador"){
+alert("Labrador: Friendly, great for families");
+}
+
+else if(breed=="husky"){
+alert("Husky: Energetic and loves cold weather");
+}
+
+else if(breed=="german shepherd"){
+alert("German Shepherd: Very intelligent and protective");
+}
+
+else{
+alert("Breed info coming soon!");
+}
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>🐶 Samit Pets</h1>
+<p>Perfect Guide for First Time Dog Owners</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Care</a>
+<a href="#">Training</a>
+<a href="#">Gallery</a>
+<a href="#">Tools</a>
+</nav>
+
+<div class="section">
+
+<div class="card">
+<h2>Dog Care</h2>
+<p>Daily care tips for your dog.</p>
+</div>
+
+<div class="card">
+<h2>Dog Food</h2>
+<p>Healthy food guide for dogs.</p>
+</div>
+
+<div class="card">
+<h2>Training</h2>
+<p>Teach your dog basic commands.</p>
+</div>
+
+</div>
+
+<div class="section gallery">
+
+<h2>Dog Gallery</h2>
+
+<img src="https://placedog.net/400/300">
+<img src="https://placedog.net/401/300">
+<img src="https://placedog.net/402/300">
+
+</div>
+
+<div class="section">
+
+<h2>Dog Breed Finder</h2>
+
+<input id="breed" placeholder="Type breed (labrador)">
+<button onclick="findBreed()">Find Breed</button>
+
+</div>
+
+<div class="section">
+
+<h2>Dog Care Tip</h2>
+
+<button onclick="dogTip()">Get Dog Tip</button>
+
+</div>
+
+<footer>
+
+<p>© 2026 Samit Pets</p>
+
+</footer>
+
+</body>
+</html>
